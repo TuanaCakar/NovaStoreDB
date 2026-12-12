@@ -70,10 +70,7 @@ kullanılarak veritabanı geri yüklenebilir.
 
 ## Proje Ekran Görüntüleri
 
-SQL sorgularının sonuçları ve veritabanı
-yedekleme işlemlerine ait 7 ekran görüntüsü
-SQL_Testleri klasöründe bulunmaktadır.
-
+SQL sorgularının sonuçları, veritabanı yedekleme işlemleri ve SQL kaynak dosyasının test sonucuna ait 8 ekran görüntüsü SQL_Testleri klasöründe bulunmaktadır.
 ## Geliştirici
 
 Tuana Çakar
